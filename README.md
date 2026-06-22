@@ -1,4 +1,4 @@
-# portfolio
+# Portfólio
 
 # Projeto 1 -> Sistema CRM - Gestão Interna de Leads e RH 🚀
 
